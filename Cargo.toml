@@ -1,0 +1,11 @@
+[ workspace ]
+members = [
+  "crates/ezwm-macos",
+  "crates/ezwm-core",
+  "crates/ezwm-primitives",
+  "crates/ezwm-lua",
+  "crates/ezwm-ipc",
+  "crates/ezwmctl",
+  "crates/ezwm-daemon"
+]
+resolver = "2"
