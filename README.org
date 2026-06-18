@@ -1,3 +1,2 @@
 * EZWM
 Window manager written in Rust for MacOS.
-** Why EZWM
